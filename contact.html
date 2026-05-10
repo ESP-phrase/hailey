@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — Eventful Collective</title>
+<meta name="description" content="Send Eventful Collective a note about your wedding, celebration, or brand event. Most replies go out within two business days." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600&family=Caveat:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<!-- SUBHERO -->
+<header class="subhero contact">
+  <nav>
+    <a href="/" class="mark" aria-label="Home">&nbsp;</a>
+    <ul>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/#services">Services</a></li>
+      <li><a href="/#journal">Journal</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div>
+    <span class="eyebrow">Say hello</span>
+    <h1>Tell me about <em>your day.</em></h1>
+    <p>Even if it's still just a vague idea on a napkin — I'd love to hear it.</p>
+  </div>
+</header>
+
+<!-- CONTACT -->
+<section class="contact-band">
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow">A note from me</span>
+      <h2>I read every single one.</h2>
+      <p>No form-letters, no auto-responders pretending to be people. When you hit send, the email actually lands in my inbox — usually I write back within two business days.</p>
+      <p>If you'd rather skip the form, email me directly. Both go to the same place.</p>
+
+      <div class="info-block">
+        <div class="info-label">Email</div>
+        <div class="info-value"><a href="mailto:hello@eventfulcollective.com">hello@eventfulcollective.com</a></div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">Studio</div>
+        <div class="info-value">Austin, Texas · by appointment</div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">Hours</div>
+        <div class="info-value">Mon – Thu · 10a – 5p CT</div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">Elsewhere</div>
+        <div class="info-value"><a href="#">Instagram</a> · <a href="#">Pinterest</a></div>
+      </div>
+    </div>
+
+    <form class="inquire reveal" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Sent — talk soon!'; this.querySelector('button').disabled=true;">
+      <div class="row">
+        <div>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required placeholder="Hailey & Sam" />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@somewhere.com" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="kind">What kind of event?</label>
+          <select id="kind" name="kind">
+            <option>Wedding</option>
+            <option>Milestone celebration</option>
+            <option>Private dinner</option>
+            <option>Brand activation</option>
+            <option>Consulting only</option>
+            <option>Mentorship / education</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div>
+          <label for="date">Approx. date</label>
+          <input id="date" name="date" type="text" placeholder="June 2026, or 'flexible'" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="guests">Guest count</label>
+          <input id="guests" name="guests" type="text" placeholder="60 give or take" />
+        </div>
+        <div>
+          <label for="budget">Ballpark budget</label>
+          <input id="budget" name="budget" type="text" placeholder="$50k – $80k" />
+        </div>
+      </div>
+
+      <div>
+        <label for="message">Tell me anything</label>
+        <textarea id="message" name="message" placeholder="The vibe, the venue, your favorite movie, what makes you nervous, what you secretly hope happens — whatever you've got."></textarea>
+      </div>
+
+      <p class="small">I'll write back within two business days. Pinky promise.</p>
+
+      <button class="btn terra" type="submit">Send the note</button>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" style="background: var(--tertiary);">
+  <div class="faq-inner">
+    <h2>Before you ask</h2>
+    <details>
+      <summary>What happens after I send the form?</summary>
+      <p>I read it that day. Within two business days I'll reply with a few honest questions, a sense of whether we're a good fit, and (if we are) a link to book a 30-minute call. No assistants, no sales funnels.</p>
+    </details>
+    <details>
+      <summary>Do you do consultations for free?</summary>
+      <p>The first 30-minute call is free — it's how we figure out whether the chemistry is right. After that, planning is a paid engagement.</p>
+    </details>
+    <details>
+      <summary>Can you handle a destination event?</summary>
+      <p>Yes. About a third of what we do is destination — mostly U.S. west coast, Mexico, and Europe. Travel is billed separately and transparently.</p>
+    </details>
+    <details>
+      <summary>I don't have a date or venue yet — can I still reach out?</summary>
+      <p>Please do. The earlier we talk, the more we can shape the day together. "I have a feeling and a budget" is plenty to start with.</p>
+    </details>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-mark">Eventful Collective</div>
+      <p>A boutique studio for events, consulting, and education. Serving Austin, Texas and coast-to-coast — available for thoughtful weddings worldwide.</p>
+      <p style="margin-top:1rem;"><a href="mailto:hello@eventfulcollective.com" style="color:var(--secondary);text-decoration:none;">hello@eventfulcollective.com</a></p>
+    </div>
+    <div>
+      <div class="col-title">Studio</div>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#journal">Journal</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="col-title">Elsewhere</div>
+      <ul>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Pinterest</a></li>
+        <li><a href="#">The Knot</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bar">© 2026 Eventful Collective · made by hand in Austin, TX <span style="font-family:var(--script);text-transform:none;letter-spacing:0;font-size:1.4rem;color:var(--secondary);margin-left:0.6rem;vertical-align:-0.4em;">— A.</span></div>
+</footer>
+
+<aside class="sticker" id="sticker"><span class="blink"></span> Currently planning · Spring 2026</aside>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.18, rootMargin: '0px 0px -60px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  window.addEventListener('load', () => setTimeout(() => document.getElementById('sticker').classList.add('in'), 800));
+</script>
+
+</body>
+</html>
